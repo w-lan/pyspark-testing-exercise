@@ -6,7 +6,8 @@
     "features": {
         "ghcr.io/devcontainers/features/java:1": {
             "version": "17"
-        }
+        },
+        "ghcr.io/devcontainers/features/git-lfs:1": {}
     },
 
     "postCreateCommand": "python -m venv --clear .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install --only-binary=pyarrow -r requirements.txt",
