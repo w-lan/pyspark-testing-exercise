@@ -1,0 +1,6 @@
+pyspark==3.5.9
+pytest>=8,<9
+ruff>=0.11,<1
+pandas>=2,<3
+pyarrow==19.0.1
+setuptools>=68
